@@ -1,0 +1,128 @@
+input{
+    width: 300px;
+}
+#one{
+    display: inline;
+    position: absolute;top: -3px;
+}
+#two{
+
+    position: absolute;top: 50px;
+}
+#three{
+
+    position: absolute;top: 55px;
+    right: 45px;
+}
+#four{
+    display: inline;
+    position: absolute;top: 70px;
+}
+#five{
+
+    position: absolute;top: 120px;
+}
+#six{
+
+    position: absolute;top: 125px;
+    right: 50px;
+}
+#seven{
+    display: inline;
+    position: absolute;top: 140px;
+}
+#eight{
+
+    position: absolute;top: 190px;
+}
+#nine{
+
+    position: absolute;top: 190px;
+    right: 7px;
+}
+#ten{
+    display: inline;
+        position: absolute;top: 275px;
+        left: 430px;
+
+}
+
+#eleven{
+    
+        position: absolute;top: 323px;
+        left: 430px;
+
+}
+#bara{
+    display: inline;
+        position: absolute;top: 340px;
+        left: 430px;
+
+}
+#tera{
+        position: relative;top: -144px; left: 105px;
+}
+#choda{
+            position: relative;top: -145px; left: 420px;
+
+}
+#pandra{
+                position: relative;top: -145px; left: 420px;
+
+}
+#sola{
+                position: relative;top: -140px; left: 420px;
+
+}
+#satra{
+                position: relative;top: -145px; left: 420px;
+
+}
+#athara{
+    position: relative;top: -140px;
+}
+#uniees{
+        position: relative;top: -145px;
+        width: 700px;
+
+}
+#bees{
+            position: relative;top: -150px;
+
+}
+#ukees{
+                position: relative;top: -155px;
+
+}
+#byees{
+                    position: relative;top: -160px;
+
+}
+#tyees{
+                    position: relative;top: -160px;
+
+}
+#ahmed{
+    position: relative;top: -170px;
+}
+#radio{
+    position: relative;top: -185px;
+    left: -150px;
+}
+#yes{
+    position: relative;top: -200px;
+}
+#name{
+    position: absolute;top: 805px;
+    left: -90px;
+}
+#no{
+    position: relative;top: -235px;left: 50px;
+}
+h2{
+    position: relative;top: -250px;left: 300px;
+}
+body:hover{
+    background-color: blueviolet;
+
+}
